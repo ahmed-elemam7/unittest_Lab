@@ -1,0 +1,66 @@
+2026-05-23 12:55:20,959 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,959 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,962 - BankSystemLogger - INFO - Created account ACC0003 for Alice Wonderland.
+2026-05-23 12:55:20,962 - BankSystemLogger - INFO - Created account ACC0003 for Alice Wonderland.
+2026-05-23 12:55:20,964 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,964 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,968 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,968 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,969 - BankSystemLogger - INFO - Deposited 50.00 into account ACC0001.
+2026-05-23 12:55:20,969 - BankSystemLogger - INFO - Deposited 50.00 into account ACC0001.
+2026-05-23 12:55:20,971 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,971 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,974 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,974 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,976 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,976 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,978 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,978 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,979 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,979 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,981 - BankSystemLogger - WARNING - Data source file 'nofile.json' not found.  Starting with empty account list.
+2026-05-23 12:55:20,981 - BankSystemLogger - WARNING - Data source file 'nofile.json' not found.  Starting with empty account list.
+2026-05-23 12:55:20,982 - BankSystemLogger - WARNING - Data source file 'nofile.json' not found.  Starting with empty account list.
+2026-05-23 12:55:20,982 - BankSystemLogger - WARNING - Data source file 'nofile.json' not found.  Starting with empty account list.
+2026-05-23 12:55:20,992 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,992 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:20,998 - BankSystemLogger - ERROR - Error decoding JSON in 'invalid.json'. Starting with empty account list.
+2026-05-23 12:55:20,998 - BankSystemLogger - ERROR - Error decoding JSON in 'invalid.json'. Starting with empty account list.
+2026-05-23 12:55:20,999 - BankSystemLogger - ERROR - Error decoding JSON in 'invalid.json'. Starting with empty account list.
+2026-05-23 12:55:20,999 - BankSystemLogger - ERROR - Error decoding JSON in 'invalid.json'. Starting with empty account list.
+2026-05-23 12:55:21,001 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,001 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,010 - BankSystemLogger - INFO - Accounts loaded from file.
+2026-05-23 12:55:21,010 - BankSystemLogger - INFO - Accounts loaded from file.
+2026-05-23 12:55:21,011 - BankSystemLogger - INFO - Accounts loaded from file.
+2026-05-23 12:55:21,011 - BankSystemLogger - INFO - Accounts loaded from file.
+2026-05-23 12:55:21,013 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,013 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,022 - BankSystemLogger - INFO - Accounts loaded from file.
+2026-05-23 12:55:21,022 - BankSystemLogger - INFO - Accounts loaded from file.
+2026-05-23 12:55:21,025 - BankSystemLogger - INFO - Accounts successfully saved
+2026-05-23 12:55:21,025 - BankSystemLogger - INFO - Accounts successfully saved
+2026-05-23 12:55:21,026 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,026 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,028 - BankSystemLogger - INFO - Transferred 25.00 from ACC0001 to ACC0002.
+2026-05-23 12:55:21,028 - BankSystemLogger - INFO - Transferred 25.00 from ACC0001 to ACC0002.
+2026-05-23 12:55:21,030 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,030 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,032 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,032 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,034 - BankSystemLogger - ERROR - Transfer failed: Insufficient balance.
+2026-05-23 12:55:21,034 - BankSystemLogger - ERROR - Transfer failed: Insufficient balance.
+2026-05-23 12:55:21,035 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,035 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,037 - BankSystemLogger - ERROR - Transfer failed: Withdrawal amount must be positive.
+2026-05-23 12:55:21,037 - BankSystemLogger - ERROR - Transfer failed: Withdrawal amount must be positive.
+2026-05-23 12:55:21,039 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,039 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,040 - BankSystemLogger - INFO - Withdrew 25.00 from account ACC0001.
+2026-05-23 12:55:21,040 - BankSystemLogger - INFO - Withdrew 25.00 from account ACC0001.
+2026-05-23 12:55:21,042 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,042 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,044 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,044 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,047 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
+2026-05-23 12:55:21,047 - BankSystemLogger - WARNING - Data source file 'mock' not found.  Starting with empty account list.
